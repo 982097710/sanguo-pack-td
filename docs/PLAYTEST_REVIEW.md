@@ -1,4 +1,4 @@
-# 《虎符守城（SanGuo Pack TD）》深度试玩评测与肉鸽设计改进方案
+# 《卡包三国（SanGuo Pack TD）》深度试玩评测与肉鸽设计改进方案
 
 > **评测视角**：资深肉鸽（Roguelike / Roguelite）重度玩家 & 肉鸽数值/系统策划  
 > **对标参考**：《卡包英雄（Card Pack Hero）》《Nodebuster》《Loop Hero》《Vampire Survivors》《9 Kings》《Balatro》  
