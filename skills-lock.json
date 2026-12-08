@@ -1,0 +1,47 @@
+{
+  "skills": {
+    "build-game-audio-feedback": {
+      "commit": "687616407bfa79e1b124853fec042defc92eb6c8",
+      "computedHash": "80fad632da978194758698c9f8e75ad0c8d45bf3a7ba267fcd75e30f7a1c1391",
+      "skillPath": "agent-skills/game-development/build-game-audio-feedback/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "card-game": {
+      "commit": "93d39af1870675611f2542b4aa417cd42b2314a0",
+      "computedHash": "736cee13df6815c77e8792029789967531e9f82e5ddea6c8c6cd59e53dcd1977",
+      "skillPath": "skills/genres/card-game/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "game-feel": {
+      "commit": "93d39af1870675611f2542b4aa417cd42b2314a0",
+      "computedHash": "7b028b48ac7ed34951296f0d0265283f097dff0a6165441caae6135c9b9d7a2d",
+      "skillPath": "skills/disciplines/game-feel/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "game-ui-ux": {
+      "commit": "93d39af1870675611f2542b4aa417cd42b2314a0",
+      "computedHash": "8c45b9607f5ce39f72171bee18b8ce6de73849e6e69dd96e6e4aa4975aded93f",
+      "skillPath": "skills/disciplines/game-ui-ux/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "roguelike": {
+      "commit": "93d39af1870675611f2542b4aa417cd42b2314a0",
+      "computedHash": "3499ea41d885ca8d526095fda4777f5b110276a9c55ecb752f9db1867df1b2af",
+      "skillPath": "skills/genres/roguelike/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "tower-defense": {
+      "commit": "93d39af1870675611f2542b4aa417cd42b2314a0",
+      "computedHash": "cd3ab1dc70525ed03356b9cf7b3c726e12aca0b0589ecb2df40836210eea8fda",
+      "skillPath": "skills/genres/tower-defense/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

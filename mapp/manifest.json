@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "id": "01a25481-2051-7fb2-b1f1-59c4c156524f",
+  "name": "虎符守城",
+  "tags": ["游戏", "塔防", "三国", "卡牌"],
+  "version": "1.0.0",
+  "entry": "index.html",
+  "script": "app.js",
+  "style": "app.css",
+  "permissions": ["audio.webAudio", "storage.read", "storage.write"],
+  "media": {}
+}

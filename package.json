@@ -1,0 +1,23 @@
+{
+  "name": "sanguo-pack-td",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "三国题材撕卡包实时塔防增量小游戏原型（纯 TS 核心层，支持后续无缝迁移至 Cocos Creator / 微信与抖音小游戏）",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "preview": "vite preview",
+    "build:mapp": "tsc --noEmit && vite build --config vite.mapp.config.ts && node scripts/pack-mapp.mjs",
+    "build:mapp:debug": "MINI_APP_DEBUG=1 tsc --noEmit && MINI_APP_DEBUG=1 vite build --config vite.mapp.config.ts && node scripts/pack-mapp.mjs",
+    "deploy:remote": "gcloud run deploy sanguo-pack-td --source=. --region=asia-east1 --project=${GCP_PROJECT_ID:?Set GCP_PROJECT_ID} --no-invoker-iam-check --quiet"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "vite": "^6.0.0",
+    "vitest": "^5.1.2"
+  }
+}
